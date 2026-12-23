@@ -112,6 +112,10 @@ It includes:
 ### 7. Additional Screenshot
 ![Additional Screenshot](Screenshot%202026-12-23%20145242.png)
 
+## Project Presentation
+
+- [Download Presentation (PPTX)](ppt_mini_project_clean%20%281%29%20%281%29.pptx)
+
 ## Future Scope
 
 - Integration with more industrial organizations.
