@@ -93,7 +93,7 @@ It includes:
 Screenshots of the application will be added here.
 
 ### 1. Home Page
-![Home Page](images/home.png)
+![Home Page](images/home.png
 
 ### 2. Worker Dashboard
 ![Worker Dashboard](images/worker-dashboard.png)
