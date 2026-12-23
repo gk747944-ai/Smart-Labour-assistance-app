@@ -88,9 +88,6 @@ It includes:
 
 *Note: Actual deduction calculations depend on the applicable salary structure and statutory rules configured in the system.*
 
-## Project Screenshots
-
-Screenshots of the application will be added here.
 
 ## Project Screenshots
 
