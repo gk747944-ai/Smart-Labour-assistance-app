@@ -92,23 +92,28 @@ It includes:
 
 Screenshots of the application will be added here.
 
+## Project Screenshots
+
 ### 1. Home Page
-![Home Page](images/home.png
+![Home Page](Screenshot%202026-12-23%20143332.png)
 
 ### 2. Worker Dashboard
-![Worker Dashboard](images/worker-dashboard.png)
+![Worker Dashboard](Screenshot%202026-12-23%20144941.png)
 
 ### 3. Attendance Management
-![Attendance Management](images/attendance.png)
+![Attendance Management](Screenshot%202026-12-23%20145002.png)
 
 ### 4. Salary Details
-![Salary Details](images/salary-details.png)
+![Salary Details](Screenshot%202026-12-23%20145037.png)
 
 ### 5. HR/Admin Dashboard
-![HR Dashboard](images/hr-dashboard.png)
+![HR Dashboard](Screenshot%202026-12-23%20145216.png)
 
 ### 6. AI Voice Assistant / IVR
-![AI Voice Assistant](images/voice-assistant.png)
+![AI Voice Assistant](Screenshot%202026-12-23%20145227.png)
+
+### 7. Additional Screenshot
+![Additional Screenshot](Screenshot%202026-12-23%20145242.png)
 
 ## Future Scope
 
